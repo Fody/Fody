@@ -9,3 +9,7 @@ updates:
   # V 18 ships only net472 and net11.0, so the net10.0 tests cannot load it
   - dependency-name: "Microsoft.Build*"
     versions: [">= 18"]
+  # Pinned: must stick with 17.11.4 to stay backward compatible with the msbuild that loads Fody
+  - dependency-name: "Microsoft.Build.Utilities.Core"
+  # Pinned: must stay in [17.0;18.0), see Directory.Packages.props
+  - dependency-name: "Microsoft.Build.Tasks.Core"
