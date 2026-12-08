@@ -1,9 +1,3 @@
-using System;
-using System.IO;
-using System.Threading.Tasks;
-using Fody;
-using Mono.Cecil;
-using VerifyTUnit;
 using TestResult = Fody.TestResult;
 
 // tests share the temp folders

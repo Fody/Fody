@@ -1,11 +1,3 @@
-using System;
-using System.IO;
-using System.Linq;
-using System.Threading.Tasks;
-using VerifyTUnit;
-using Fody;
-using Mono.Cecil;
-
 // ReSharper disable UnusedVariable
 // tests share the temp folders
 [NotInParallel]

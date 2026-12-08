@@ -19,7 +19,7 @@ public class IsolatedAssemblyLoadContext
     {
         var assemblyFile = Path.Combine(AssemblyLocation.CurrentDirectory, "FodyIsolated.dll");
         var innerWeaver = (IInnerWeaver)appDomain.CreateInstanceFromAndUnwrap(assemblyFile, "InnerWeaver");
-        #if(NETSTANDARD)
+        #if NETSTANDARD
         innerWeaver.LoadContext = this;
         #endif
         return innerWeaver;

@@ -1,6 +1,3 @@
-using System.Collections.Generic;
-using System;
-
 public interface IInnerWeaver : IDisposable
 {
     string AssemblyFilePath { get; set; }
@@ -18,7 +15,7 @@ public interface IInnerWeaver : IDisposable
     string ProjectDirectoryPath { get; set; }
     string ProjectFilePath { get; set; }
     string? DocumentationFilePath { get; set; }
-    #if(NETSTANDARD)
+    #if NETSTANDARD
     IsolatedAssemblyLoadContext LoadContext { get; set; }
     #endif
     void Execute();

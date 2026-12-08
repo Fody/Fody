@@ -129,6 +129,7 @@ public class WeavingTask :
 
     public List<WeaverEntry> GetWeaversFromProps()
     {
+        // ReSharper disable once ConditionIsAlwaysTrueOrFalseAccordingToNullableAPIContract
         if (WeaverFiles == null)
         {
             return new();

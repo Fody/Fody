@@ -37,7 +37,7 @@ public class TestAssemblyResolver : IAssemblyResolver
         string name,
         [NotNullWhen(true)] out string? assemblyLocation)
     {
-#if (NETSTANDARD2_0)
+#if NETSTANDARD2_0
         if (string.Equals(name, "netstandard", StringComparison.OrdinalIgnoreCase))
         {
             var netstandard = Path.Combine(

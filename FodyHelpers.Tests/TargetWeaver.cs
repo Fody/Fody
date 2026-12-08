@@ -1,6 +1,3 @@
-using System.Collections.Generic;
-using Fody;
-
 public class TargetWeaver : BaseModuleWeaver
 {
     public override void Execute()
@@ -10,9 +7,11 @@ public class TargetWeaver : BaseModuleWeaver
         Check(type != null);
 
         type = FindType("System.Boolean");
+        // ReSharper disable once ConditionIsAlwaysTrueOrFalseAccordingToNullableAPIContract
         Check(type != null);
 
         type = FindType("Boolean");
+        // ReSharper disable once ConditionIsAlwaysTrueOrFalseAccordingToNullableAPIContract
         Check(type != null);
 
         result = TryFindType("Boolean", out type);

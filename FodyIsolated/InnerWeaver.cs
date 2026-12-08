@@ -26,7 +26,7 @@ public partial class InnerWeaver :
     public List<string> ReferenceCopyLocalPaths { get; set; } = null!;
     public List<string> RuntimeCopyLocalPaths { get; set; } = null!;
     public List<string> DefineConstants { get; set; } = null!;
-#if (NETSTANDARD)
+#if NETSTANDARD
     public IsolatedAssemblyLoadContext LoadContext { get; set; } = null!;
 #endif
     bool cancelRequested;

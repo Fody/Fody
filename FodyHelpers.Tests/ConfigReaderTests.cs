@@ -1,8 +1,3 @@
-using System.Threading.Tasks;
-using System.Xml.Linq;
-using Fody;
-using VerifyTUnit;
-
 public class ConfigReaderTests
 {
     [Test]
