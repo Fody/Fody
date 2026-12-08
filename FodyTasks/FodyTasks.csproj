@@ -12,11 +12,11 @@
   <ItemGroup>
     <PackageReference Include="Nullable" PrivateAssets="All" />
     <!-- 
-    Must stick with Microsoft.Build.Utilities.Core 17.11.4 to stay backward compatible.
+    Must stick with Microsoft.Build.Utilities.Core 17.14.28 to stay backward compatible.
     It is just a compile time interface reference, and we don't ship this, so there is no risk about any vulnerability.
     At runtime it will use the version installed with dotnet/msbuild, which is e.g. 18.10.1 in the latest .NET SDK, and that version is not vulnerable.
     -->
-    <PackageReference Include="Microsoft.Build.Utilities.Core" VersionOverride="17.11.4" NoWarn="NU1903" PrivateAssets="All" IsPinned="true" Pinned="true" Justification="Must stick with version 17.11.4 to stay backward compatible - we don't ship this, but depend on the version installed with dotnet/msbuild"/>
+    <PackageReference Include="Microsoft.Build.Utilities.Core" VersionOverride="17.14.28" NoWarn="NU1903" PrivateAssets="All" IsPinned="true" Pinned="true" Justification="Must stick with version 17.x to stay backward compatible - we don't ship this, but depend on the version installed with dotnet/msbuild"/>
   </ItemGroup>
 
   <ItemGroup>
@@ -43,9 +43,9 @@
     </ItemGroup>
 
     <Error Condition="'@(_PinnedMicrosoftBuildUtilitiesCoreReference)' == ''"
-           Text="Microsoft.Build.Utilities.Core package reference is required and must stay pinned to version 17.11.4." />
-    <Error Condition="'%(_PinnedMicrosoftBuildUtilitiesCoreReference.VersionOverride)' != '17.11.4'"
-           Text="Microsoft.Build.Utilities.Core must stay pinned to version 17.11.4. Current VersionOverride is '%(_PinnedMicrosoftBuildUtilitiesCoreReference.VersionOverride)'." />
+           Text="Microsoft.Build.Utilities.Core package reference is required and must stay pinned to version 17.14.28." />
+    <Error Condition="'%(_PinnedMicrosoftBuildUtilitiesCoreReference.VersionOverride)' != '17.14.28'"
+           Text="Microsoft.Build.Utilities.Core must stay pinned to version 17.14.28. Current VersionOverride is '%(_PinnedMicrosoftBuildUtilitiesCoreReference.VersionOverride)'." />
   </Target>
 
 </Project>

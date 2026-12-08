@@ -27,7 +27,7 @@
   <ItemGroup>
     <PackageMitigation Include="System.Security.Cryptography.Pkcs" Version="9.0.0" Justification="Dependency of Microsoft.Build.Tasks.Core" />
     <PackageMitigation Include="System.Security.Cryptography.Xml" Version="9.0.0" Justification="Dependency of Microsoft.Build.Tasks.Core" />
-    <PackageMitigation Include="Microsoft.Build.Utilities.Core" Version="17.11.4" Justification="Must stick with version 17.11.4 to stay backward compatible - we don't ship this, but depend on the version installed with dotnet/msbuild" />
+    <PackageMitigation Include="Microsoft.Build.Utilities.Core" Version="17.14.28" Justification="Must stick with version 17.x to stay backward compatible - we don't ship this, but depend on the version installed with dotnet/msbuild" />
   </ItemGroup>
 
   <!--
