@@ -1,4 +1,3 @@
-using System;
 using WithNugetAndInSolutionWeavers;
 
 public class WithNugetAndInSolutionWeaversTest

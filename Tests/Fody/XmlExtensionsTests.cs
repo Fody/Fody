@@ -1,5 +1,4 @@
 using System.Diagnostics;
-using System.Linq;
 using System.Xml.Linq;
 
 public class XmlExtensionsTests

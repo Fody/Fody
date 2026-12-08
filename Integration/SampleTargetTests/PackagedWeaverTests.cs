@@ -1,8 +1,6 @@
 #pragma warning disable IDE0022 // Use expression body for methods
 
-using System;
 using System.Globalization;
-using System.IO;
 using JetBrains.Annotations;
 
 [assembly: SampleWeaver.Sample]

@@ -1,6 +1,3 @@
-using System.IO;
-using System.Linq;
-
 // WeaversHistory uses static state
 [NotInParallel]
 public class WeaversHistoryTests

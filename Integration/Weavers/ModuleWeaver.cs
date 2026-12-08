@@ -1,5 +1,4 @@
-﻿using System.Collections.Generic;
-using Fody;
+﻿using Fody;
 using Mono.Cecil;
 
 public class ModuleWeaver: BaseModuleWeaver

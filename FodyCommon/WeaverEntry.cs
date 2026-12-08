@@ -1,5 +1,3 @@
-using System.IO;
-
 [Serializable]
 public class WeaverEntry
 {

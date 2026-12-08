@@ -1,5 +1,3 @@
-using System.IO;
-using System.Linq;
 using DummyAssembly;
 
 public class AssemblyResolverTests

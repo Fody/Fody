@@ -1,6 +1,3 @@
-using System.IO;
-using System.Linq;
-
 public class ModuleReaderTests
 {
     [Test]

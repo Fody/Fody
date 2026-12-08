@@ -1,5 +1,3 @@
-using System.IO;
-
 public class SolutionPathValidatorTests
 {
     [Test]
