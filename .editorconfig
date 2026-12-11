@@ -140,8 +140,8 @@ csharp_new_line_before_members_in_anonymous_types = true
 csharp_place_type_constraints_on_same_line = false:error
 csharp_wrap_before_first_type_parameter_constraint = true:error
 csharp_wrap_extends_list_style = true:error
-csharp_wrap_after_dot_in_method_calls false
-csharp_wrap_before_binary_pattern_op false
+csharp_wrap_after_dot_in_method_calls = false
+csharp_wrap_before_binary_pattern_op = false
 resharper_csharp_wrap_object_and_collection_initializer_style = chop_always
 resharper_csharp_place_simple_initializer_on_single_line = false
 
