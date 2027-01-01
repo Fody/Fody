@@ -117,6 +117,7 @@ jobs:
     timeout-minutes: 60
     outputs:
       build-version: ${{ steps.version.outputs.build-version }}
+      build_attempt: ${{ github.run_attempt }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -165,7 +166,7 @@ jobs:
         uses: actions/cache/restore@v6
         with:
           path: nugets/*.nupkg
-          key: nupkgs-e2e-${{ github.run_id }}-${{ github.run_attempt }}
+          key: nupkgs-e2e-${{ github.run_id }}-${{ needs.e2e-build.outputs.build_attempt }}
           fail-on-cache-miss: true
 
       - name: Copy nuget to integration source folder
